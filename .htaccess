@@ -1,0 +1,11 @@
+# Включаем mod_rewrite
+RewriteEngine On
+RewriteBase /
+
+# Если запрашиваемый файл или папка существует — отдаём как есть
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Иначе — перенаправляем всё на index.html
+RewriteRule . /index.html [L]

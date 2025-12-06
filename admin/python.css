@@ -1,0 +1,194 @@
+
+.python{
+    display: flex;
+    margin-left: 100px;
+    display: flex;          
+    align-items: center;    
+    justify-content: space-between; 
+    gap: 20px;  
+}
+
+.python .python-content h3 {
+    font-size: 48px;
+}
+
+.python .python-content .bio-python2 h3 {
+    font-size: 48px;
+}
+
+.python .python-content .bio-python .bio-python2 p{
+    font-size: 17px;
+}
+
+.py-image{
+    width: 650px;
+    margin-right: 250px;
+}
+
+.btn-py{
+    display: inline-block;
+    margin-top: 1rem;
+    border-radius: 5rem;
+    background: #30308c;         
+    padding: .7rem 2.5rem;
+    cursor: pointer;
+    font-size: 1.7rem;
+    color: white;                 
+    border: 2px solid #30308c;    
+    transition: 0.3s ease; 
+    text-decoration: none;
+}
+
+.btn-py:hover{
+    background: white;         
+    color: #30308c;            
+    border: 2px solid #30308c;
+    text-decoration: none;
+}
+
+
+.people-icon-py{
+    margin-top: 10px;
+    width: 29px;
+}
+
+.people-count {
+    display: flex;
+    align-items: center; 
+    margin-top: 10px;
+}
+
+.people-icon-py {
+    width: 23px;     
+    height: 23px;
+}
+
+.count {
+    font-weight: 600;
+    color: #000000;        
+    padding-top: 10px; 
+    padding-left: 10px;           
+}
+
+.python, .bio-python {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px; 
+    padding: 20px;
+}
+
+.content-area {
+    display: flex;
+    flex-direction: column; 
+    width: 100%;
+}
+
+.bio-python {
+    display: flex;
+    align-items: center;
+    margin-left: 100px;
+    margin-right: 335px;
+    display: flex;          
+    align-items: center;    
+    justify-content: space-between; 
+    gap: 20px;  
+    align-items: flex-start;
+}
+
+.py-content h3{
+    margin-bottom: 25px;
+    font-size: 34px;
+}
+
+.bio-python2 img{
+    width: 471px;
+    height: 280px;
+    border-radius: 8%;
+}
+
+
+@media (max-width: 768px) {
+
+.navbar {
+    gap: 16px;
+}
+
+.python,.bio-python {
+    flex-direction: column;
+    align-items: stretch;
+    margin-left: 16px;
+    margin-right: 16px;
+    padding: 16px;
+    gap: 16px;
+}
+
+.python .python-content { order: 1; }
+.py-image { order: 2; width: 100%; margin-right: 0; }
+
+.python .python-content h3 { font-size: 34px; }
+.py-content h3 { font-size: 28px; }
+.python .python-content .bio-python .bio-python2 p { font-size: 16px; }
+
+.bio-python2 img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.btn-py {
+    width: 100%;
+    text-align: center;
+    font-size: 1.2rem;
+    padding: .8rem 1.2rem;
+}
+
+.navbar .nav-center,
+body.show-mobile-search .navbar .nav-left,
+body.show-mobile-search .navbar .nav-right {
+    display: none;
+}
+
+.navbar .nav-right .search-button,
+body.show-mobile-search .navbar .search-back-button,
+body.show-mobile-search .navbar .nav-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-layout .screen-overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 15;
+    width: 100%;
+    height: 100vh;
+    background: var(--overlay-dark-color);
+    transition: 0.2s ease;
+}
+
+body.sidebar-hidden .main-layout .screen-overlay {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.main-layout .sidebar {
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 20;
+    height: 100vh;
+    transition: 0.2s ease;
+}
+
+body.sidebar-hidden .main-layout .sidebar {
+    left: -280px;
+}
+
+.main-layout .sidebar .nav-left {
+    display: flex;
+}
+}
+
+

@@ -1,0 +1,112 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap");
+
+body {
+  background: var(--white-color);
+  padding-top: 80px;
+}
+
+.logo{
+  width: 55px;
+  margin-left: 25px;
+}
+
+.form-control {
+  border-radius: 50px;
+}
+
+.nav-link {
+  position: relative;
+  color: #000;
+  transition: color 0.3s ease;
+}
+
+.nav-link1{
+  text-decoration: none;
+  color: #000;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #3b82f6;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #3b82f6;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.custom-btn{
+  color: #fff;              
+  background-color: #3762a8; 
+  border-color: #3762a8;     
+  transition: 0.3s;
+  border-radius: 45%;
+  padding: 6px 9px;
+}
+
+.custom-btn:hover {
+  background-color: #ffffff;
+  border-color: #2563eb;
+}
+
+.img-catalog{
+    width: 25px;
+    height: 25px;
+    margin: 0 10.8px 0;
+}
+
+.account-settings .user-profile {
+    text-align: center;
+}
+.account-settings .user-profile .user-avatar {
+    margin: 0 0 1rem 0;
+}
+.account-settings .user-profile .user-avatar img {
+    width: 90px;
+    height: 90px;
+    -webkit-border-radius: 100px;
+    -moz-border-radius: 100px;
+    border-radius: 100px;
+}
+.account-settings .user-profile h5.user-name {
+    margin: 0 0 0.5rem 0;
+}
+.account-settings .about {
+    text-align: center;
+}
+.account-settings .about h5 {
+    margin: 0 0 15px 0;
+    color: #007ae1;
+}
+.account-settings .about p {
+    font-size: 0.825rem;
+}
+.form-control {
+    border: 1px solid #cfd1d8;
+    -webkit-border-radius: 2px;
+    -moz-border-radius: 2px;
+    border-radius: 2px;
+    font-size: .825rem;
+    background: #ffffff;
+    color: #2e323c;
+}
+
+.card {
+    background: #ffffff;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    border-radius: 5px;
+    border: 0;
+    margin-bottom: 1rem;
+}
+
+.object-fit-cover { object-fit: cover; }
